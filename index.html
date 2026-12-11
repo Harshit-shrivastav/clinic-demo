@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Smile Care Dental Studio | Indirapuram, Ghaziabad</title>
+<meta name="description" content="Family dental clinic in Indirapuram, Ghaziabad. Book an appointment online for check-ups, implants, braces and root canal treatment." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span class="brand-text">Smile Care<small>Dental Studio</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Treatments</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="tel:+919999999999">Call</a>
+      <a class="btn btn-solid" href="#book">Book appointment</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Indirapuram, Ghaziabad</p>
+        <h1>Dentistry that fits around your day.</h1>
+        <p class="lede">Same-day appointments, clear prices before treatment, and a dentist who explains what is happening. Evening slots available until 8 pm.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid btn-lg" href="#book">Book an appointment</a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/919999999999" rel="noopener">WhatsApp us</a>
+        </div>
+        <ul class="trust">
+          <li><strong>12,000+</strong> patients treated</li>
+          <li><strong>4.9</strong> average rating</li>
+          <li><strong>Open 7 days</strong> 10 am to 8 pm</li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="hero-card-row"><span>Next available</span><strong>Today, 6:30 pm</strong></div>
+        <div class="hero-card-row"><span>Consultation</span><strong>Rs 300</strong></div>
+        <div class="hero-card-row"><span>Nearest metro</span><strong>Vaishali, 1.2 km</strong></div>
+        <div class="hero-card-note">Prices are shown before you sit in the chair, not after.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="wrap">
+      <h2>Treatments</h2>
+      <p class="section-lede">Every treatment starts with a check-up and a written estimate.</p>
+      <div class="grid">
+        <article class="card"><h3>Check-up and cleaning</h3><p>Scaling, polishing and a full examination. 40 minutes.</p><span class="price">from Rs 800</span></article>
+        <article class="card"><h3>Root canal</h3><p>Single-sitting RCT with rotary instruments. Painless protocol.</p><span class="price">from Rs 4,500</span></article>
+        <article class="card"><h3>Dental implants</h3><p>Titanium implants with a 10 year warranty on the fixture.</p><span class="price">from Rs 25,000</span></article>
+        <article class="card"><h3>Braces and aligners</h3><p>Metal, ceramic and clear aligners with monthly reviews.</p><span class="price">from Rs 35,000</span></article>
+        <article class="card"><h3>Kids dentistry</h3><p>Fluoride, sealants and a first visit that does not scare them.</p><span class="price">from Rs 600</span></article>
+        <article class="card"><h3>Emergency care</h3><p>Same-day slots for pain, swelling or a broken tooth.</p><span class="price">call first</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section section-alt">
+    <div class="wrap about-inner">
+      <div>
+        <h2>Who you will see</h2>
+        <p>Dr A. Sharma, BDS, MDS (Conservative Dentistry). Twelve years in practice, the last six in Indirapuram. Every plan is written down with the cost of each step, and nothing is added mid-treatment without asking you first.</p>
+        <ul class="ticks">
+          <li>Digital X-rays on site, no separate lab trip</li>
+          <li>Sterilisation protocol you can ask to see</li>
+          <li>Hindi, English and Punjabi spoken</li>
+        </ul>
+      </div>
+      <div class="stat-block">
+        <div><strong>12</strong><span>years in practice</span></div>
+        <div><strong>6</strong><span>years in Indirapuram</span></div>
+        <div><strong>7</strong><span>days a week</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="section">
+    <div class="wrap book-inner">
+      <div class="book-copy">
+        <h2>Book an appointment</h2>
+        <p>Pick a slot and we confirm on WhatsApp within 15 minutes during clinic hours. No prepayment.</p>
+        <p class="muted">This is a demo site. The form sends a WhatsApp message to the clinic number.</p>
+      </div>
+      <form class="book-form" id="booking" novalidate>
+        <label>Your name<input type="text" name="name" autocomplete="name" required placeholder="Full name" /></label>
+        <label>Mobile number<input type="tel" name="phone" inputmode="numeric" autocomplete="tel" required placeholder="10 digit mobile" /></label>
+        <label>Treatment
+          <select name="treatment">
+            <option>Check-up and cleaning</option>
+            <option>Root canal</option>
+            <option>Dental implants</option>
+            <option>Braces or aligners</option>
+            <option>Kids dentistry</option>
+            <option>Emergency</option>
+          </select>
+        </label>
+        <label>Preferred date<input type="date" name="date" required /></label>
+        <label>Preferred time
+          <select name="slot">
+            <option>10:00 am</option><option>12:00 pm</option><option>4:00 pm</option><option>6:30 pm</option><option>7:30 pm</option>
+          </select>
+        </label>
+        <button class="btn btn-solid btn-lg" type="submit">Request this slot</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="reviews" class="section section-alt">
+    <div class="wrap">
+      <h2>What patients say</h2>
+      <div class="grid reviews">
+        <blockquote class="card"><p>“I had put off a root canal for a year. It took one sitting and I felt nothing.”</p><cite>Ritu, Vaishali</cite></blockquote>
+        <blockquote class="card"><p>“They gave me the cost in writing before starting. No surprises at the counter.”</p><cite>Amit, Indirapuram</cite></blockquote>
+        <blockquote class="card"><p>“My son actually asks to go back. That says enough.”</p><cite>Priya, Vasundhara</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="section">
+    <div class="wrap visit-inner">
+      <div>
+        <h2>Visit the clinic</h2>
+        <address>
+          Smile Care Dental Studio<br />
+          2nd floor, Shipra Sun City Market<br />
+          Indirapuram, Ghaziabad 201014
+        </address>
+        <p class="hours">Mon to Sun, 10:00 am to 8:00 pm<br />Emergency calls after 8 pm on the same number</p>
+        <p><a class="btn btn-solid" href="https://wa.me/919999999999" rel="noopener">Message on WhatsApp</a></p>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Map to Smile Care Dental Studio" src="https://www.openstreetmap.org/export/embed.html?bbox=77.35%2C28.63%2C77.39%2C28.66&layer=mapnik" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Smile Care Dental Studio, Indirapuram, Ghaziabad. Demo site built by Harshit Shrivastav.</p>
+    <p><a href="tel:+919999999999">+91 99999 99999</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
